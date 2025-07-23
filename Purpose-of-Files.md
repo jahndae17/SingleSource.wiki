@@ -10,3 +10,5 @@
 |jest.config.ts     | TypeScript-based configuration file for https://jestjs.io/, a popular JavaScript testing framework|
 |package-lock.json  | Dependency Tree Locking for the exact versions of packages installed with npm in [Node.js](https://github.com/jahndae17/SingleSource/wiki/What-is-Node.js%3F) projects|
 |package.json       | central configuration file for any Node.js project. It serves as a manifest that defines the project's metadata, dependencies, scripts, and configuration settings |
+|reviewpad.yml      | Configuration file for [Reviewpad](https://github.com/jahndae17/SingleSource/wiki/What-is-Reviewpad%3F)|
+|| Typescript Compiler Configuration (How do tsconfig.jest.json and jest.config.ts differ?)[]|
